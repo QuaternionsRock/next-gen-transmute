@@ -1,0 +1,2 @@
+# next-gen-transmute
+Stable backport of the unstable [Next-Gen Transmute](https://github.com/rust-lang/rust/issues/155079) functions [`transmute_prefix`](https://docs.rs/next-gen-transmute/latest/next_gen_transmute/fn.transmute_prefix.html) and [`transmute_neo`](https://docs.rs/next-gen-transmute/latest/next_gen_transmute/fn.transmute_neo.html) to Rust 1.56
